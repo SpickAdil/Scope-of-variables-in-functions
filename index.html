@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scope of variables in functions</title>
+</head>
+<body>
+    <button type="button" onclick="First_function()">Click Me to multipy the bottom two values!</button>
+    <p id="result1">This is where the result will be shown.</p>
+    <p id="num1"></p>
+    <p id="num2"></p>
+
+
+    <script>
+        var x = 5
+        var y = 3
+
+        function First_function(){
+            document.getElementById("result1").innerHTML = x * y;
+        }
+        document.getElementById("num1").innerHTML = x;
+        document.getElementById("num2").innerHTML = y
+    </script>
+</body>
+</html>
